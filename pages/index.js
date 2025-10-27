@@ -1,0 +1,1 @@
+// Main app component - use the full code provided in ChatGPT response

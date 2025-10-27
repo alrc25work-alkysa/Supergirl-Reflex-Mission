@@ -1,0 +1,1 @@
+// Progress component - use the full code provided in ChatGPT response
